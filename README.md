@@ -1,0 +1,2 @@
+# ntnu_judgecode
+rt
